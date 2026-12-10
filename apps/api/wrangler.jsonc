@@ -1,0 +1,27 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "fit-manager-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-03-01",
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "ENVIRONMENT": "development",
+    "WHATSAPP_API_URL": "https://graph.facebook.com/v21.0"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "fit-manager-db",
+      // Placeholder ID for local development & tests.
+      // Replace with the real ID returned by `npx wrangler d1 create fit-manager-db` before deploying to Cloudflare.
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "drizzle"
+    }
+  ],
+  "triggers": {
+    // Runs every hour: marks overdue payments and triggers scheduled reminders (Phase 5)
+    "crons": ["0 * * * *"]
+  }
+}

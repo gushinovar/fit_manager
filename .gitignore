@@ -1,24 +1,23 @@
-# The directory to ignore when transferring files to server
-/_build/
-/cover/
-/deps/
-/doc/
-/.fetch
-tmp/
-*.ez
+# Dependencies
+node_modules/
 
-# Generated on runtime
-/priv/static/cache_manifest.json
+# Build outputs
+dist/
+build/
 
-# Credentials & secrets
-/.env
-/.env.*
-!/.env.example
+# Cloudflare Wrangler
+.wrangler/
+.dev.vars
 
-# Development and testing
-/fit_manager_*.tar.gz
+# Environment files
+.env
+.env.local
+.env.*.local
 
-# Terraform
-terraform/.terraform/
-terraform/*.tfstate*
-terraform/.terraform.lock.hcl
+# Test & coverage
+coverage/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

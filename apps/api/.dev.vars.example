@@ -1,0 +1,7 @@
+# Copy this file to `.dev.vars` for local Wrangler secrets (never commit `.dev.vars`)
+# In production, set these with: npx wrangler secret put <KEY>
+
+FITMANAGER_API_KEY=dev-local-secret-change-me
+WHATSAPP_ACCESS_TOKEN=
+WHATSAPP_PHONE_NUMBER_ID=
+WHATSAPP_VERIFY_TOKEN=

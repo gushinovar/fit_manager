@@ -1,0 +1,24 @@
+{
+  "name": "fit-manager",
+  "version": "0.2.0",
+  "private": true,
+  "description": "FitManager — Personal Training Agentic Platform on Cloudflare Workers + D1 + TypeScript CLI",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:api": "npm --workspace=@fit-manager/api run dev",
+    "db:migrate:local": "npm --workspace=@fit-manager/api run db:migrate:local",
+    "db:migrate:remote": "npm --workspace=@fit-manager/api run db:migrate:remote",
+    "db:generate": "npm --workspace=@fit-manager/api run db:generate",
+    "deploy:api": "npm --workspace=@fit-manager/api run deploy",
+    "fitm": "npm --workspace=@fit-manager/cli run start --",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm --workspace=@fit-manager/api run test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
