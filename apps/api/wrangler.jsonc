@@ -7,16 +7,14 @@
     "enabled": true
   },
   "vars": {
-    "ENVIRONMENT": "development",
+    "ENVIRONMENT": "production",
     "WHATSAPP_API_URL": "https://graph.facebook.com/v21.0"
   },
   "d1_databases": [
     {
       "binding": "DB",
       "database_name": "fit-manager-db",
-      // Placeholder ID for local development & tests.
-      // Replace with the real ID returned by `npx wrangler d1 create fit-manager-db` before deploying to Cloudflare.
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "0a5ad04e-8089-49a3-90f8-3ca8585e0c91",
       "migrations_dir": "drizzle"
     }
   ],

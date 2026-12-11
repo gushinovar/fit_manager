@@ -14,6 +14,7 @@ export default defineWorkersConfig(async () => {
           wrangler: { configPath: "./wrangler.jsonc" },
           miniflare: {
             bindings: {
+              ENVIRONMENT: "test",
               TEST_MIGRATIONS: migrations,
             },
           },
